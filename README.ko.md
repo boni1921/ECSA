@@ -2,6 +2,7 @@
 **사용자 지정 도구로 Clip Studio Assets 경험을 한층 강화하세요**
 
 [![설치](https://img.shields.io/badge/설치-GreasyFork-00b4ab)](https://greasyfork.org/scripts/476919-ecsa)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FF5E5B?style=flat&logo=kofi&logoColor=white)](https://ko-fi.com/boni0610)
 
 🇨🇳 [简体中文](README.md) · 🇺🇸 [English](README.en.md) · 🇯🇵 [日本語](README.ja.md) · 🇰🇷 [한국어](README.ko.md) · 🇪🇸 [Español](README.es.md) · 🇫🇷 [Français](README.fr.md) · 🇩🇪 [Deutsch](README.de.md)
 
